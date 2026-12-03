@@ -6,9 +6,7 @@ cd QuantumTransferLearning
 pip install -r requirements.txt
 
 # Running the Code
-To train and evaluate the model on the CIFAR10 dataset, run the following command:
-
-python train.py
+To train and evaluate the model on the CIFAR10 dataset, run the following command: python train.py
 
 This will train the model and print out the validation accuracy.
 
